@@ -77,6 +77,9 @@ Full pipeline: Kali (DMZ) -> PLC -> Suricata (ICS sensor) -> Wazuh agent
 - [03 Attack](docs/03-attack.md)
 - [04 Detection](docs/04-detection.md)
 - [05 SIEM integration](docs/05-siem-integration.md)
+- [06 Behavioral detection](docs/06-behavioral-detection.md)
+- [07 ESXi deployment](docs/07-esxi-deployment.md)
+- [08 Splunk integration](docs/08-splunk-integration.md)
 
 ## Credits
 Built on [GRFICSv3](https://github.com/Fortiphyd/GRFICSv3) by Fortiphyd
